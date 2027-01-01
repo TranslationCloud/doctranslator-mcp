@@ -86,6 +86,7 @@ Add a remote MCP server of type HTTP with the address `https://mcp.doctranslator
 | `check_document` | Says whether your plan covers the whole document. | `quotes:read` |
 | `add_document` | Adds a file, with the language it is in and the language you want. | `documents:upload` |
 | `get_upload` | Says whether the file from an upload page has arrived. | `documents:upload` |
+| `preview_document` | Shows a translated preview of the first page, before you translate. Up to 5 documents a day. | `quotes:read` |
 | `translate_document` | Starts the translation, only when your plan covers it. | `orders:create` |
 | `get_download_link` | Gives a link to the translated file. It works for 15 minutes and 5 opens. | `orders:download` |
 
