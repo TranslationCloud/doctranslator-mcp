@@ -3,7 +3,7 @@
   "name": "com.doctranslator/mcp",
   "title": "DocTranslator",
   "description": "Translate PDF, Word, Excel and PowerPoint files into 100+ languages with the layout kept.",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "websiteUrl": "https://doctranslator.com/mcp",
   "repository": {
     "url": "https://github.com/TranslationCloud/doctranslator-mcp",
